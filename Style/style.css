@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+.nav {
+    background-color: #322E41;
+}
+
+.nav__box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav__list {
+    display: flex;
+}
+
+.nav__link {
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    color: #fff;
+    padding: 23px 22px;
+    display: block;
+    transition: 0.5s;
+    border-radius: 8px;
+}
+
+.nav__link:hover {
+    background-color: #fff;
+    color: #D47300;
+    transition: 0.5s;
+    transform: translateY(8px);
+}
+
+.intro {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../Images/introBg.png);
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.intro__title {
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 100%;
+    color: #fff;
+}
+
+.intro__text {
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    color: #fff;
+}
+
+body {
+    background-color: #e3e3e3;
+}
+
+.nike__left {
+    width: 540px;
+    height: 467px;
+    background-color: #fff;
+    padding: 15px;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 6px;
+}
+
+.left__title {
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 100%;
+    color: #2C2A2A;
+}
+
+.left__text {
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 120%;
+    color: #9B9B9B;
+}
+
+.nike__box {
+    display: flex;
+    gap: 30px;
+    transform: translateY(-37px);
+}
+
+.nike__right {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.item {
+    width: 255px;
+    height: 218px;
+    background-color: #fff;
+    border-radius: 6px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.item__title {
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 6px;
+    color: #2C2A2A;
+}
+
+.item__text {
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 16px;
+    color: #9B9B9B;
+    text-align: center;
+}
+
+.footer {
+    background-color: #322E41;
+    padding: 40px 0;
+}
+
+.footer__box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer__form {
+    display: flex;
+    flex-direction: column;
+    max-width: 350px;
+    width: 100%;
+    gap: 10px;
+}
+
+.footer__textarea,
+.footer__input {
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 18px;
+    color: #000;
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.footer__textarea {
+    resize: none;
+    height: 86px;
+}
+
+.footer__textarea::placeholder,
+.footer__input::placeholder {
+    color: #9B9B9B;
+}
+
+.footer__btn {
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 18px;
+    color: #fff;
+    background-color: #544294;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 0;
+}
+
+.footer__lists {
+    display: flex;
+    gap: 73px;
+}
+
+
+
+
+
+
+.footer__list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer__link {
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    color: #fff;
+}
+.footer__link:hover{
+    color: #D47300;
+}
+
+.footer__links{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+}
+
+.close img,
+.menu img{
+    width: 25px;
+    height: 25px;
+    display: none;
+}
+#check{
+    display: none;
+}
